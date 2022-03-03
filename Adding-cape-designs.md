@@ -8,7 +8,7 @@ Once the mod is installed, it generates a folder in the root of your game instan
 Be sure to take note of the file names of your textures! You will be needing them later!
 
 ### Elytras
-Elytras work a bit differently and have their own separate folder found within the capes folder. `.minecraft/capes/elytras` You MUST place matching elytra textures with the SAME file name or issues will arise. For example, if you have a "blue" cape design, you will have `blue.png` in `.minecraft/capes` and a matching elytra texture named `blue.png` in `.minecraft/capes/elytras`. If you do not wish to use elytra textures, you can disable them in the mod client config.
+Elytras work a bit differently and have their own separate folder found within the capes folder. `.minecraft/capes/elytras` If you want a matching elytra texture, you MUST place matching elytra textures with the SAME file name or issues will arise. For example, if you have a "blue" cape design, you will have `blue.png` in `.minecraft/capes` and a matching elytra texture named `blue.png` in `.minecraft/capes/elytras`. However, if you choose not to have a matching elytra texture, the default one will be used instead. If you do not wish to use elytra textures, you can disable them in the mod client config.
 
 ---
 
