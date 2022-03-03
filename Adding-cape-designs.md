@@ -4,7 +4,6 @@ Adding Cape designs is as simple as dragging and dropping files into a folder. P
 
 ## The texture folder
 Once the mod is installed, it generates a folder in the root of your game instance. `.minecraft/capes` (If you haven't launched the game yet you will not see this folder, you can create one now if you wish.) This is where your cape textures will be stored. Simply just drag and drop all your `.png` textures of your cape designs and your done. The mod will register them on launch.
-> Note that currently, reloading the game resources will not refresh this registry. I know, it's inconvenient. I'm looking into it. If you made changes to this folder, you will need to restart the game for changes to be applied.
 
 Be sure to take note of the file names of your textures! You will be needing them later!
 
